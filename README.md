@@ -2,13 +2,13 @@
 
 A quantitative study examining  how perceived organizational support (POS) influences turnover intention (TI) among 210 healthcare workers in public hospitals in Kumasi, Ghana, with a focus on the moderating and mediating role of organizational commitment (OC).
 
-
+---
 ## Project Description
 
 This repository contains the full R-based data analysis for a cross-sectional study examining the organizational factors shaping turnover intentions in resource-constrained public hospitals. Guided by Social Exchange Theory, the study investigates how support from the organization affects worker commitment and their intention to leave.
 The analysis integrates moderation, mediation, factor analysis, and robust regression diagnostics, offering a methodological template for organizational psychology and health workforce research in low- and middle-income countries.
 
-
+---
 
 ## Research Questions & Hypotheses
 
@@ -18,7 +18,7 @@ The analysis integrates moderation, mediation, factor analysis, and robust regre
 - RQ4: Does organizational commitment moderate (and mediate) the relationship between POS and TI?
 
 All four hypotheses (H1–H4) were supported.
-
+---
 ## Dataset
 
 - **Source**: Primary cross-sectional survey conducted in 2025
@@ -36,20 +36,28 @@ All four hypotheses (H1–H4) were supported.
 Raw data is not publicly shared due to ethical restrictions; aggregated/synthetic data or cleaned analysis dataset available upon reasonable request.
 
 ## Methods Used
+---
 **Scale & Reliability**
+
 - Cronbach’s α
 - Exploratory Factor Analysis (EFA)
 - Item reverse-scoring diagnostics
+- 
 **Descriptive & Inferential Stats**
+  
 - Summary tables
 - Normality tests (Shapiro–Wilk, skewness/kurtosis)
 - Pearson & Spearman correlations
+- 
 **Regression Modelling**
+  
 - Hierarchical multiple regression
 - Interaction terms (POS × OC)
 - Simple slopes analysis
 - Johnson–Neyman intervals
+- 
 **Mediation Analysis**
+  
 - lavaan structural equation modelling
 - Bootstrapped indirect effects (1,000 resamples)
 - Diagnostics
@@ -58,7 +66,9 @@ Raw data is not publicly shared due to ethical restrictions; aggregated/syntheti
 - Breusch–Pagan (heteroskedasticity)
 - Durbin–Watson (autocorrelation)
 - Influence measures (Cook’s D, leverage)
+  
 **Visualizations**
+
 - Interaction plots
 - Correlation matrices
 - Predicted probability curves
@@ -67,7 +77,7 @@ All analyses were performed in R through an R Markdown workflow.
 
 
 ## Key Findings
-
+---
 - POS (M = 2.81), OC (M = 2.90), and TI (M = 3.00) indicate overall low support, moderate commitment, and high turnover intention.
 - Due to reverse-worded items, raw correlations appear counter-intuitive—but correct interpretation shows:
   Lower POS → Higher TI
@@ -82,27 +92,25 @@ Female employees report higher TI than males
 - Most requested organizational improvements:
 Financial support, tools/equipment, career development opportunities
 
-- Moderate perceived support (M = 2.81), commitment (M = 2.Download90), and relatively high turnover intention (M = 3.00) on 5-point scales
-- Counter-intuitive positive correlations due to negatively worded items (higher raw scores = lower actual support/commitment)
-- After reversing interpretation: lower POS and lower OC strongly predict higher turnover intention
-- Organizational commitment significantly moderates the POS–TI relationship (ΔR² = 5.8%, p = .004): the link is strong when commitment is low, but disappears when commitment is high
-- Partial mediation by OC in the POS → TI pathway (indirect effect β = 0.23, p < .001)
-- Younger employees and females show significantly higher turnover intention
-- Financial and technical support were the most frequently requested improvements
+
 
 ## Folder Structure
+---
+ Folder Structure
+ data/                 # Cleaned  datasets
+ scripts/              # R scripts for analysis
+ README.md             # This file
+ analysis.Rmd          # Full reproducible R Markdown workflow
 
-📁 Folder Structure
-├── data/                 # Cleaned  datasets
-├── scripts/              # R scripts for analysis
-├── README.md             # This file
-└── analysis.Rmd          # Full reproducible R Markdown workflow
-🔁 Reproducibility
+
+ Reproducibility
 Install required packages:
 install.packages(c(
   "dplyr", "tidyr", "ggplot2", "psych", "car", "lmtest",
   "broom", "lavaan", "interactions", "kableExtra"
 ))
+
+
 To reproduce:
 Clone the repository
 Place the cleaned dataset in the data/ folder
@@ -110,6 +118,8 @@ Open analysis.Rmd in RStudio
 Click Knit or run:
 rmarkdown::render("analysis.Rmd")
 The full HTML/PDF report will be generated.
-👤 Author
+
+
+ Author
 Ankomah Lawrence Sei
 BSc Statistics, KNUST
